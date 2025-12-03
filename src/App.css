@@ -1,0 +1,72 @@
+.main{
+  height:100vh;
+  overflow:hidden;
+  display: flex;
+  align-items: center;
+  gap:20px;;
+  align-items: center;
+  flex-direction:column;
+  padding:10px;
+
+}
+
+#shifra{
+  height: 70%;
+}
+span{
+background: linear-gradient(to right,rgb(34,221,231),rgb(237,4,125)); 
+ 
+  background-clip:text;
+  color:transparent;
+}
+button{
+  width: 180px; 
+  height:40px;
+  display: flex;
+  align-items: center;
+  justify-content:center;
+  gap: 10px;
+  font-size: 20px;
+  border-radius: 30px;
+  border: none;
+  background-color: rgb(102, 161, 213);
+  box-shadow:2px 2px 100px rgb(102, 161, 213) ;
+  cursor: pointer;
+}
+#speaking{
+  height: 50px;
+}
+p{
+  font-size: 20px;
+  color: white;
+}
+.response{
+ 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+ 
+}
+#aigif{
+  height: 25px;
+  width:50vh
+}
+.response {
+  margin-top: 20px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.prompt {
+  color: #333;
+  font-weight: 500;
+}
+
+.airesponse {
+  color: #0066ff;
+  font-weight: 600;
+}
